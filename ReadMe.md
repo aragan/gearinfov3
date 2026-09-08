@@ -2,7 +2,9 @@
 Gearinvov3
 Aragan version
 
+Addons discord server
 
+https://discord.gg/HrnbfuQ4hw
 
 ![Gi logo](https://i.imgur.com/g0iJMJk.jpg# )
 

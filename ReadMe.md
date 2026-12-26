@@ -83,6 +83,8 @@ Command shortcuts:
  //gi update                         - Force one GearSwap update
  //gi updategs | ugs                 - Toggle send info to GearSwap
  //gi updategs true | false          - Force updategs on/off
+ //gi traits                         - Count job traits, merits and job point gifts in DA/TA, STP/DTA, CRIT/CRTD and SB (on by default)
+ //gi traits on | off | status       - off shows gear and buffs only; status says what your job adds
  //gi debug                          - Toggle debug mode
  //gi dnc                            - Toggle Haste Samba (main DNC)
 
